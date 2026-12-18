@@ -1,0 +1,169 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "Georg Brückner (1870), Ch. II.3 Die Mundart (pp. 138-154)",
+    "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/139.html"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "isogloss_thueringisch_vogtlaendisch",
+        "name_de": "Osterländisch-Thüringische / Vogtländische Sprachscheide",
+        "name_en": "Osterlandic–Thuringian / Vogtlandic Dialect Boundary",
+        "from_zone": "Osterländisch / Thüringisch (Gera & Pflege Reichenfels)",
+        "to_zone": "Vogtländisch / Wisentaländisch (Schleiz–Tanna)",
+        "phenomenon_de": "Übergang vom ausgeglicheneren thüringisch-osterländischen Vokalismus (Unterland & Pflege Reichenfels) zur oberländisch-vogtländischen Vokalbrechung und härteren Konsonantierung.",
+        "phenomenon_en": "Transition from Thuringian–Osterlandic vocalism (Unterland & Pflege Reichenfels) toward Vogtlandic broken vowels and harder consonants.",
+        "page": "139",
+        "quote": "Die thüringische Mundart herrscht vor im Unterlande und im reichenfelser Gebiete, die fränkische an der oberen Saale und am Frankenwald, wo sogar Titschendorf ganz im rein fränkischen Dialect aufgeht; die sächsische Mundart greift an der oberen Elster in das Oberland herüber und …",
+        "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/139.html"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.72,
+            50.7
+          ],
+          [
+            11.84,
+            50.69
+          ],
+          [
+            11.96,
+            50.68
+          ],
+          [
+            12.08,
+            50.69
+          ],
+          [
+            12.22,
+            50.72
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "isogloss_vogtlaendisch_fraenkisch",
+        "name_de": "Vogtländisch / Fränkisch-Oberländische Sprachscheide (Obere Saale)",
+        "name_en": "Vogtlandic / Franconian–Oberland Isogloss (Upper Saale)",
+        "from_zone": "Vogtländisch (Schleiz–Saalburg–Tanna)",
+        "to_zone": "Fränkisch-Oberländisch (Lobenstein–Ebersdorf–Wurzbach)",
+        "phenomenon_de": "Scheide zwischen dem mitteldeutsch-vogtländischen Wisentaland und dem fränkisch geprägten Oberland an der oberen Saale und am Frankenwald (Diphthongierungen wie 'Schtei uff Aller, doi freischt').",
+        "phenomenon_en": "Divide between Vogtlandic Wisentaland and Franconian upper Saale / Franconian Forest speech (diphthongization and vocalic softening).",
+        "page": "139",
+        "quote": "Die thüringische Mundart herrscht vor im Unterlande und im reichenfelser Gebiete, die fränkische an der oberen Saale und am Frankenwald, wo sogar Titschendorf ganz im rein fränkischen Dialect aufgeht; die sächsische Mundart greift an der oberen Elster in das Oberland herüber und …",
+        "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/139.html"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.46,
+            50.59
+          ],
+          [
+            11.58,
+            50.57
+          ],
+          [
+            11.69,
+            50.53
+          ],
+          [
+            11.76,
+            50.48
+          ],
+          [
+            11.84,
+            50.44
+          ],
+          [
+            11.93,
+            50.41
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "isogloss_ostbayerisch_saechsisch",
+        "name_de": "Ostbayerisch-Sächsischer Einflussgürtel ('enk' / '-l'-Isoglosse)",
+        "name_en": "East Bavarian–Saxon Contact Belt ('enk' / '-l' Isogloss)",
+        "from_zone": "Thüringisch-Fränkisches Binnenland",
+        "to_zone": "Ostbayerisch-Sächsische Randzone (Obere Elster / Tanna–Hirschberg)",
+        "phenomenon_de": "Einstrahlung des Sächsischen über die obere Elster sowie ostbayerischer (ostlechischer) Reliktformen: Dualpronomen 'enk' (euch), Diminutiv '-l', l/n/r-Schwund.",
+        "phenomenon_en": "Upper Saxon intrusion across the upper Elster together with East Bavarian lexical/morphological traits ('enk' = you, '-l' diminutive, l/n/r elision).",
+        "page": "139",
+        "quote": "Die thüringische Mundart herrscht vor im Unterlande und im reichenfelser Gebiete, die fränkische an der oberen Saale und am Frankenwald, wo sogar Titschendorf ganz im rein fränkischen Dialect aufgeht; die sächsische Mundart greift an der oberen Elster in das Oberland herüber und …",
+        "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/139.html"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.16,
+            50.76
+          ],
+          [
+            12.06,
+            50.66
+          ],
+          [
+            11.97,
+            50.56
+          ],
+          [
+            11.91,
+            50.47
+          ],
+          [
+            11.86,
+            50.39
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "isogloss_rein_fraenkisch_titschendorf",
+        "name_de": "Rein-Fränkische Frankenwald-Sprachgrenze (Titschendorf)",
+        "name_en": "Pure Franconian Forest Linguistic Line (Titschendorf)",
+        "from_zone": "Lobenstein-Wurzbacher Mischfränkisch",
+        "to_zone": "Rein-Fränkisch (Titschendorf / bayerisches Franken)",
+        "phenomenon_de": "Südwestliche Kammlinie des Frankenwaldes, jenseits derer Titschendorf nach Brückner vollständig im rein fränkischen Dialekt aufgeht.",
+        "phenomenon_en": "Southwestern Franconian Forest crest where Titschendorf speaks pure Franconian according to Brückner.",
+        "page": "139",
+        "quote": "Die thüringische Mundart herrscht vor im Unterlande und im reichenfelser Gebiete, die fränkische an der oberen Saale und am Frankenwald, wo sogar Titschendorf ganz im rein fränkischen Dialect aufgeht; die sächsische Mundart greift an der oberen Elster in das …",
+        "edition_url": "https://maelkolb.github.io/Thuringia-digital-edition/seite/139.html"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.46,
+            50.45
+          ],
+          [
+            11.53,
+            50.43
+          ],
+          [
+            11.61,
+            50.4
+          ],
+          [
+            11.71,
+            50.39
+          ]
+        ]
+      }
+    }
+  ]
+}

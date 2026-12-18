@@ -1,0 +1,339 @@
+{
+  "states": [
+    {
+      "id": "sachsen_weimar",
+      "name_de": "Großherzogthum Sachsen-Weimar",
+      "name_en": "Grand Duchy of Saxe-Weimar",
+      "short": "Sachsen-Weimar",
+      "lat": 50.745,
+      "lon": 11.795,
+      "border_stunden_unterland": 5.0,
+      "border_stunden_oberland": null,
+      "source_page": "5"
+    },
+    {
+      "id": "sachsen_altenburg",
+      "name_de": "Herzogthum Sachsen-Altenburg",
+      "name_en": "Duchy of Saxe-Altenburg",
+      "short": "Sachsen-Altenburg",
+      "lat": 50.928,
+      "lon": 11.825,
+      "border_stunden_unterland": 9.0,
+      "border_stunden_oberland": null,
+      "source_page": "5"
+    },
+    {
+      "id": "preussen",
+      "name_de": "Königreich Preußen (Prov. Sachsen)",
+      "name_en": "Kingdom of Prussia (Prov. Saxony)",
+      "short": "Preußen",
+      "lat": 51.018,
+      "lon": 12.145,
+      "border_stunden_unterland": 3.0,
+      "border_stunden_oberland": 6.0,
+      "source_page": "5"
+    },
+    {
+      "id": "reuss_aeltere_linie",
+      "name_de": "Fürstenthum Reuß ä. L. (Greiz)",
+      "name_en": "Principality of Reuss Elder Line (Greiz)",
+      "short": "Reuß ä. L.",
+      "lat": 50.628,
+      "lon": 12.155,
+      "border_stunden_unterland": null,
+      "border_stunden_oberland": 22.0,
+      "source_page": "5"
+    },
+    {
+      "id": "koenigreich_sachsen",
+      "name_de": "Königreich Sachsen",
+      "name_en": "Kingdom of Saxony",
+      "short": "Kgr. Sachsen",
+      "lat": 50.525,
+      "lon": 12.065,
+      "border_stunden_unterland": 1.0,
+      "border_stunden_oberland": 8.0,
+      "source_page": "5"
+    },
+    {
+      "id": "schwarzburg_rudolstadt",
+      "name_de": "Fürstenthum Schwarzburg-Rudolstadt",
+      "name_en": "Principality of Schwarzburg-Rudolstadt",
+      "short": "Schwarzburg-Rudolstadt",
+      "lat": 50.575,
+      "lon": 11.46,
+      "border_stunden_unterland": null,
+      "border_stunden_oberland": 3.6,
+      "source_page": "5"
+    },
+    {
+      "id": "sachsen_meiningen",
+      "name_de": "Herzogthum Sachsen-Meiningen",
+      "name_en": "Duchy of Saxe-Meiningen",
+      "short": "Sachsen-Meiningen",
+      "lat": 50.478,
+      "lon": 11.415,
+      "border_stunden_unterland": null,
+      "border_stunden_oberland": 1.2,
+      "source_page": "5"
+    },
+    {
+      "id": "koenigreich_bayern",
+      "name_de": "Königreich Bayern",
+      "name_en": "Kingdom of Bavaria",
+      "short": "Kgr. Bayern",
+      "lat": 50.345,
+      "lon": 11.72,
+      "border_stunden_unterland": null,
+      "border_stunden_oberland": 7.2,
+      "source_page": "5"
+    }
+  ],
+  "key_border_towns": [
+    {
+      "name": "Bad Steben",
+      "state_1870": "Königreich Bayern",
+      "lat": 50.36613,
+      "lon": 11.64373,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Hof",
+      "state_1870": "Königreich Bayern",
+      "lat": 50.31875,
+      "lon": 11.9163,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Issigau",
+      "state_1870": "Königreich Bayern",
+      "lat": 50.37608,
+      "lon": 11.72093,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Lichtenberg",
+      "state_1870": "Königreich Bayern",
+      "lat": 50.38328,
+      "lon": 11.67678,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Naila",
+      "state_1870": "Königreich Bayern",
+      "lat": 50.32963,
+      "lon": 11.70841,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Nordhalben",
+      "state_1870": "Königreich Bayern",
+      "lat": 50.37412,
+      "lon": 11.51192,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Töpen",
+      "state_1870": "Königreich Bayern",
+      "lat": 50.38926,
+      "lon": 11.87406,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Elsterberg",
+      "state_1870": "Königreich Sachsen",
+      "lat": 50.60834,
+      "lon": 12.16796,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Mühltroff",
+      "state_1870": "Königreich Sachsen",
+      "lat": 50.53961,
+      "lon": 11.9278,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Pausa",
+      "state_1870": "Königreich Sachsen",
+      "lat": 50.58018,
+      "lon": 11.99709,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Plauen",
+      "state_1870": "Königreich Sachsen",
+      "lat": 50.49506,
+      "lon": 12.13465,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Blankenberg",
+      "state_1870": "Preußen",
+      "lat": 50.40316,
+      "lon": 11.7169,
+      "is_enclave_note": true
+    },
+    {
+      "name": "Crossen an der Elster",
+      "state_1870": "Preußen",
+      "lat": 50.9759,
+      "lon": 11.97606,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Gefell",
+      "state_1870": "Preußen",
+      "lat": 50.43796,
+      "lon": 11.85969,
+      "is_enclave_note": true
+    },
+    {
+      "name": "Sparnberg",
+      "state_1870": "Preußen",
+      "lat": 50.41223,
+      "lon": 11.77117,
+      "is_enclave_note": true
+    },
+    {
+      "name": "Zeitz",
+      "state_1870": "Preußen",
+      "lat": 51.04916,
+      "lon": 12.135,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Ziegenrück",
+      "state_1870": "Preußen",
+      "lat": 50.61432,
+      "lon": 11.65071,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Brückla",
+      "state_1870": "Reuß ä. L.",
+      "lat": 50.69758,
+      "lon": 12.04956,
+      "is_enclave_note": true
+    },
+    {
+      "name": "Burgk",
+      "state_1870": "Reuß ä. L.",
+      "lat": 50.55585,
+      "lon": 11.71841,
+      "is_enclave_note": true
+    },
+    {
+      "name": "Greiz",
+      "state_1870": "Reuß ä. L.",
+      "lat": 50.65626,
+      "lon": 12.20087,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Mehla",
+      "state_1870": "Reuß ä. L.",
+      "lat": 50.68878,
+      "lon": 12.05722,
+      "is_enclave_note": true
+    },
+    {
+      "name": "Plothen",
+      "state_1870": "Reuß ä. L.",
+      "lat": 50.63863,
+      "lon": 11.77316,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Remptendorf",
+      "state_1870": "Reuß ä. L.",
+      "lat": 50.52904,
+      "lon": 11.65955,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Zeulenroda",
+      "state_1870": "Reuß ä. L.",
+      "lat": 50.64874,
+      "lon": 11.97951,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Eisenberg",
+      "state_1870": "Sachsen-Altenburg",
+      "lat": 50.96913,
+      "lon": 11.89611,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Hermsdorf",
+      "state_1870": "Sachsen-Altenburg",
+      "lat": 50.89845,
+      "lon": 11.85506,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Ronneburg",
+      "state_1870": "Sachsen-Altenburg",
+      "lat": 50.86305,
+      "lon": 12.18091,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Röpsen",
+      "state_1870": "Sachsen-Altenburg",
+      "lat": 50.91316,
+      "lon": 12.10976,
+      "is_enclave_note": true
+    },
+    {
+      "name": "Lehesten",
+      "state_1870": "Sachsen-Meiningen",
+      "lat": 50.47541,
+      "lon": 11.44916,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Auma",
+      "state_1870": "Sachsen-Weimar",
+      "lat": 50.69871,
+      "lon": 11.89932,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Läwitz",
+      "state_1870": "Sachsen-Weimar",
+      "lat": 50.63206,
+      "lon": 11.9124,
+      "is_enclave_note": true
+    },
+    {
+      "name": "Münchenbernsdorf",
+      "state_1870": "Sachsen-Weimar",
+      "lat": 50.82061,
+      "lon": 11.93302,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Triptis",
+      "state_1870": "Sachsen-Weimar",
+      "lat": 50.73539,
+      "lon": 11.86324,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Weida",
+      "state_1870": "Sachsen-Weimar",
+      "lat": 50.77371,
+      "lon": 12.06071,
+      "is_enclave_note": false
+    },
+    {
+      "name": "Leutenberg",
+      "state_1870": "Schwarzburg-Rudolstadt",
+      "lat": 50.56372,
+      "lon": 11.45643,
+      "is_enclave_note": false
+    }
+  ]
+}
